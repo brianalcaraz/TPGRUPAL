@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=4 uid="uid://bktce58tsncdx"]
+[gd_scene load_steps=18 format=4 uid="uid://bktce58tsncdx"]
 
 [ext_resource type="Texture2D" uid="uid://07hs36akbp2k" path="res://Assets/13_School_16x16.png" id="1_5a7ea"]
 [ext_resource type="PackedScene" uid="uid://tsi4l7ibk5ja" path="res://Scenes/scoreUI.tscn" id="1_5v1tr"]
@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://cbe376cy7ko6r" path="res://Scenes/arco_2.tscn" id="5_fo5ed"]
 [ext_resource type="PackedScene" uid="uid://bvvwas5t55n4i" path="res://Scenes/player_1.tscn" id="7_o06y3"]
 [ext_resource type="PackedScene" uid="uid://dnud1c41wheln" path="res://Scenes/pelota.tscn" id="8_k7acu"]
+[ext_resource type="PackedScene" uid="uid://d36yqleirkyba" path="res://Scenes/CPUPlayer.tscn" id="9_0fj1v"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ukr8"]
 texture = ExtResource("1_5a7ea")
@@ -6518,7 +6519,15 @@ tile_set = SubResource("TileSet_5ukr8")
 
 [node name="CharacterBody2D" parent="." instance=ExtResource("7_o06y3")]
 z_index = 2
+position = Vector2(-68, 143)
 collision_mask = 5
+
+[node name="CPUPlayer2" parent="." instance=ExtResource("9_0fj1v")]
+light_mask = 2
+visibility_layer = 2
+z_index = 1
+position = Vector2(-69, 6)
 
 [node name="Pelota" parent="." groups=["pelota"] instance=ExtResource("8_k7acu")]
 z_index = 2
+position = Vector2(74, 92)

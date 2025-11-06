@@ -55,6 +55,7 @@ abajo={
 [layer_names]
 
 2d_render/layer_1="score"
+2d_render/layer_2="CPU"
 2d_physics/layer_1="player"
 2d_physics/layer_2="pelota"
 2d_physics/layer_3="arco"

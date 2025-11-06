@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://d36yqleirkyba"]
+
+[ext_resource type="Texture2D" uid="uid://cbs2k38xovtw8" path="res://Assets/idle_player2.png" id="1_g6xat"]
+[ext_resource type="Script" uid="uid://7g087h7iw3up" path="res://Scenes/cpu_player.gd" id="1_kqsa4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g6xat"]
+size = Vector2(21, 34)
+
+[node name="CPUPlayer2" type="CharacterBody2D"]
+script = ExtResource("1_kqsa4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("1_g6xat")
+region_enabled = true
+region_rect = Rect2(336.492, 8.71274, 15.9413, 23.2873)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 6)
+shape = SubResource("RectangleShape2D_g6xat")

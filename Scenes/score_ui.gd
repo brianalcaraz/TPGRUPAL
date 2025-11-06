@@ -2,7 +2,7 @@ extends Control
 
 var player1_score = 0
 var player2_score = 0
-var game_time = 10  # cambiar a 180 - 3 minutos exactos
+var game_time = 30  # cambiar a 180 - 3 minutos exactos
 var time_left = game_time
 
 @onready var timer_label = $timerLabel
