@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://dnud1c41wheln"]
+
+[ext_resource type="Script" uid="uid://bsjlq1hrq4bd8" path="res://Scenes/pelota.gd" id="1_usuhk"]
+[ext_resource type="Texture2D" uid="uid://07hs36akbp2k" path="res://Assets/13_School_16x16.png" id="2_usuhk"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_r0bop"]
+rough = true
+bounce = 0.5
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_usuhk"]
+
+[node name="Pelota" type="RigidBody2D"]
+collision_layer = 2
+collision_mask = 13
+physics_material_override = SubResource("PhysicsMaterial_r0bop")
+custom_integrator = true
+contact_monitor = true
+script = ExtResource("1_usuhk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_usuhk")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2.2, 2.068)
+texture = ExtResource("2_usuhk")
+region_enabled = true
+region_rect = Rect2(466.088, 963.97, 9.974, 9.81042)
